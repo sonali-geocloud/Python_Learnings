@@ -1,0 +1,12 @@
+a= 10
+b= 5
+c= 4
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("True Division:", a / b)
+print("Floor Division:", a // b)
+print ("Modulus:", a % b)
+print("Exponentiation:", a ** b)
+print("Combined Operations:", a + b * c - a / c)
+print("Combined Operations with Parentheses:", (a + b) * c - (a / c))
